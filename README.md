@@ -9,7 +9,7 @@ Games, mods, and small tools. I publish as **greybord** and here as [Greybeardyt
 
 ## Games
 
-- **[Jizz Journey](https://greybord.itch.io/jizz-journey)** — a physics-based roguelike for Windows, made in Godot. Published on itch.io.
+- **[J*** Journey](https://greybord.itch.io/jizz-journey)** — a physics-based roguelike for Windows, made in Godot. Published on itch.io.
 - **[AIscendancy](https://github.com/Greybeardyt/aiscendancy)** — greybord's fork of [rewk/aiscendancy](https://github.com/rewk/aiscendancy), a Go + Ebiten remake of *Ascendancy* (1995). You need your own copy of the original game.
 
 ## Mods
